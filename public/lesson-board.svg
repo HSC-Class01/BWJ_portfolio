@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="340" viewBox="0 0 500 340" fill="none">
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" stroke="#34455c" stroke-width="1"/></pattern>
+    <clipPath id="frame"><rect x="21" y="36" width="454" height="282" rx="13"/></clipPath>
+  </defs>
+  <rect x="29" y="44" width="454" height="282" rx="13" fill="#101625" stroke="#2c3a52"/>
+  <g clip-path="url(#frame)">
+    <path fill="#1c273d" d="M21 36h454v282H21z"/>
+    <path fill="url(#grid)" d="M21 72h454v246H21z"/>
+    <path fill="#26334a" d="M21 36h454v36H21z"/>
+    <path d="M21 72h454" stroke="#3c4c65"/>
+  </g>
+  <rect x="21" y="36" width="454" height="282" rx="13" stroke="#465771"/>
+  <g fill="#8391ac"><circle cx="42" cy="54" r="3"/><circle cx="53" cy="54" r="3"/><circle cx="64" cy="54" r="3"/></g>
+  <g font-family="ui-monospace, monospace" font-size="11" fill="#b1bdd1"><text x="246" y="58" text-anchor="middle">lesson-map.note</text><text x="43" y="299">Fig. 01 / Learning by doing</text></g>
+  <g stroke="#a8f4d2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M157 165h38m-8-7 8 7-8 7M298 165h38m-8-7 8 7-8 7" stroke-dasharray="3 0"/>
+    <path d="M388 203c0 38-24 55-57 55H165c-33 0-56-15-56-47" stroke-dasharray="4 6" opacity=".7"/>
+    <path d="m103 218 6-8 7 8" opacity=".7"/>
+  </g>
+  <g>
+    <rect x="62" y="123" width="94" height="82" rx="10" fill="#253e43" stroke="#6eaf9b"/>
+    <rect x="202" y="123" width="94" height="82" rx="10" fill="#343451" stroke="#9c8cce"/>
+    <rect x="342" y="123" width="94" height="82" rx="10" fill="#293c58" stroke="#809ecc"/>
+    <g fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M109 146c-3-3-8-4-13-2v16c5-2 10-1 13 2 3-3 8-4 13-2v-16c-5-2-10-1-13 2Zm0 0v16" stroke="#a8f4d2"/>
+      <path d="m243 146-7 7 7 7m12-14 7 7-7 7m-3-19-6 24" stroke="#d3c3ff"/>
+      <path d="M397 155h-8l-7 6v-6h-3a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3h18a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3Zm-15-8h12m-12 4h7" stroke="#b9d4ff"/>
+    </g>
+    <g text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="600"><text x="109" y="185" fill="#a8f4d2">Learn</text><text x="249" y="185" fill="#d3c3ff">Build</text><text x="389" y="185" fill="#b9d4ff">Share</text></g>
+  </g>
+  <rect x="211" y="245" width="77" height="25" rx="5" fill="#1c273d" stroke="#486271"/>
+  <text x="249" y="262" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#a8f4d2">repeat</text>
+  <g stroke="#a8f4d2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M447 28c0-13 6-19 19-19-13 0-19-7-19-19 0 12-6 19-19 19 13 0 19 6 19 19Z" transform="translate(12 16)"/>
+    <path d="M485 47v10m-5-5h10" opacity=".7"/>
+  </g>
+</svg>

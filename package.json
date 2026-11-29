@@ -1,0 +1,8 @@
+{
+  "name": "teaching-notes",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0", "build": "vite build" },
+  "devDependencies": { "vite": "^7.2.2" },
+  "dependencies": { "lucide": "npm:lucide-static@^0.545.0", "@fontsource-variable/space-grotesk": "^5.2.10" }
+}
