@@ -55,7 +55,16 @@ document.querySelector('#app').innerHTML = `
         <nav class="activity-index" aria-label="연구 및 활동 목차"><ul>${activityIndex.map(item => `<li><a class="activity-entry ${item.tone}" href="#${item.target}"><span class="activity-entry-icon">${icon(item.icon)}</span><span class="activity-entry-copy"><strong>${item.title}</strong><small>${item.text}</small></span>${icon(down)}</a></li>`).join('')}</ul></nav>
         <section class="activity-detail" id="github" aria-labelledby="profile-title" tabindex="-1">
           <h3 id="profile-title">${icon(user)} 자기소개 및 프로필</h3>
-          <div class="intro-card">${profileInfo.name ? `<h4 class="profile-person">${safeText(profileInfo.name)}</h4>` : ''}${profileInfo.introduction ? `<p class="profile-intro">${safeText(profileInfo.introduction)}</p>` : ''}</div>
+          <div class="resume-card">
+            <div class="resume-identity">
+              <span class="resume-icon">${icon(user)}</span>
+              <dl><dt>이름</dt><dd>${safeText(profileInfo.name)}</dd></dl>
+            </div>
+            <dl class="resume-details">
+              <div><dt>학과</dt><dd>${safeText(profileInfo.department)}</dd></div>
+              <div><dt>자격증</dt><dd><ul>${profileInfo.qualifications.map(item => `<li>${icon(award)}<span>${safeText(item)}</span></li>`).join('')}</ul></dd></div>
+            </dl>
+          </div>
         </section>
         <section class="activity-detail" id="certificate" aria-labelledby="certificate-title" tabindex="-1">
           <h3 id="certificate-title">${icon(award)} <span lang="en">Qualifications and Certifications</span></h3>
