@@ -90,9 +90,22 @@ h1 em{color:var(--mint);font-style:normal}
 .certificate-links{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:12px}
 .certificate-links .text-button{min-height:44px;font-size:14px}
 @media(max-width:560px){.certificate-record{grid-template-columns:minmax(0,1fr);gap:15px}.certificate-paper img{max-width:250px}}
-.intro-card{padding:clamp(16px,2.5vw,28px);background:#eff7f3;border:1px solid #cfe4da;border-radius:13px}
-.profile-person{margin:0 0 6px;overflow-wrap:anywhere}
-.profile-intro{font-size:clamp(16px,2vw,21px);font-weight:650;white-space:pre-line;overflow-wrap:anywhere}
+.resume-card{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.65fr);background:#fff;border:1px solid var(--rule);border-radius:13px;overflow:hidden;overflow-wrap:anywhere}
+.resume-card dl,.resume-card dd{margin:0}
+.resume-identity{display:flex;align-items:center;flex-wrap:wrap;gap:18px;padding:clamp(18px,3vw,32px);background:var(--ink);color:#f4f7ff}
+.resume-icon{display:grid;place-items:center;width:52px;height:52px;flex:none;border-radius:10px;color:var(--mint);background:#24394a}
+.resume-icon svg{width:25px;height:25px}
+.resume-identity dt{font-size:14px;color:#b9c8d9}
+.resume-identity dd{font-size:clamp(26px,3vw,37px);font-weight:800;line-height:1.2}
+.resume-details{padding:4px clamp(16px,3vw,32px)}
+.resume-details>div{display:grid;grid-template-columns:minmax(62px,.3fr) minmax(0,1fr);align-items:start;gap:9px;padding-block:14px}
+.resume-details>div+div{border-top:1px solid var(--rule)}
+.resume-details dt{color:var(--muted);font-size:14px;font-weight:700;line-height:1.9}
+.resume-details dd{font-weight:650}
+.resume-details ul{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;padding:0;margin:0}
+.resume-details li{display:flex;align-items:center;gap:7px}
+.resume-details li svg{width:16px;height:16px;color:#2b6a5c}
+@media(max-width:620px){.resume-card{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--ink);color:#f4f7ff}
 .footer-inner{min-height:93px;display:flex;align-items:center;justify-content:space-between;gap:15px}
 footer .brand:hover strong{color:var(--mint)}
